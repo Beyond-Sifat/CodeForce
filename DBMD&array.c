@@ -3,12 +3,20 @@
 int main()
 {
     int t;
+    printf("Enter the number of test: ");
     scanf("%d", &t);
 
     while (t--)
     {
         int s, x, n;
-        scanf("%d %d %d", &n, &s, &x);
+        printf("Enter n (array size): ");
+        scanf("%d", &n);
+
+        printf("Enter s (target sum): ");
+        scanf("%d", &s);
+
+        printf("Enter x (value to add): ");
+        scanf("%d", &x);
 
         int sum = 0;
 
